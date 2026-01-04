@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+    
+#one{
+    background-color: pink;
+    height: 100px;
+    width: 100px;
+    text-align: center;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    border-radius:15px;
+
+
+}
+#b1{
+    background-color: lightblue;
+    color: white;
+    vertical-align: middle;
+    padding: 1px 2px;
+    border-radius: 2px;
+    border: none;
+    cursor: pointer;
+    
+}
+
+h{
+width: 500px;
+height: 50px; 
+background-color:pink;
+/*border-width: 3px;
+border-style: dashed;
+border-color: black;*/
+text-align: center;
+border :3px dashed black;
+}
+#two{
+    background-color: lightgreen;
+    height: 100px;
+    width: 100px;
+    text-align: center;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    border-radius:15px;
+
+}
+#div1{
+    height: 100px;
+    width:100px;
+    color:brown;
+    text-align: center;
+    background-color:yellow;
+    border-radius: 50%;
+    border:5px solid black;
+
+
+}
+#navbar{
+    height:60px;
+    background-color:#0f1111;
+    color: white;
+
+}
+#b2{
+    color: yellow;
+    background-color: orange;
+    border: none;
+    padding:1px 5px;
+    border-radius: 2px;
+    cursor: pointer;
+}
+#logo{
+    color: orange;
+}
+a{
+    margin-right: 150px;
+    text-decoration: none;
+}
+#ele{
+    background-color: red;
+    display:inline-block;
+
+}
+#d1{
+    background-color: black;
+    color:white;
+
+}
+#logo{
+    color:orange;
+
+}
+#button{
+    color:white;
+    background-color: orange;
+    border-style:none;
+    border-radius: 3px;
+}
+#one1{
+    background-color: lightblue;
+    height: 100px;
+    width: 100px;
+    text-align: center;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    border-radius:15px;
+}
+#two2{
+    background-color: lightgreen;
+    height: 100px;
+    width: 100px;
+    text-align: center;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    border-radius:15px;
+
+}
+#three3{
+    background-color: lightyellow;
+    height: 100px;
+    width: 100px;
+    text-align: center;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    border-radius:15px;
+
+}
+.container{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    height: 500px;
+    text-align: center;
+}
+#foot{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}

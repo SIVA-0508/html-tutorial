@@ -1,0 +1,11 @@
+#box1{
+    background-color: yellow;
+    height: 100px;
+    width: 100px;
+}
+#box2{
+    background-color: purple;
+    height: 50%;
+    width: 50%;
+   margin: auto;
+}

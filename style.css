@@ -1,0 +1,72 @@
+h1 {
+    color:skyblue;
+}
+button{
+    background-color:pink;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+box{
+    width: 50px;
+    height: 100px;
+    background-color: white;
+    text-align: center;
+    line-height: 100px;
+    margin: 10px auto;
+    font-weight: classic;
+    border: 2px solid black;
+    color :black;
+}
+h1{
+    text-align: center;
+    font-weight: 500;
+}
+.container{
+    width: 50%;
+    margin: 0 auto;
+    text-align: center;
+    color :chocolate
+
+}
+
+#one{
+    color:black;
+    text-align:left;
+    font-weight: 100;
+}
+#two{
+    color:black;
+    text-align: left;
+    font-weight: 500;
+}
+#three{
+    color:black;
+    text-align: left;
+    font-weight: 900;
+}
+p{
+    text-align: middle;
+    font-weight: bold;
+    color: darkblue;
+}   
+#para{
+    text-align: center;
+    font-weight: bold;
+    color: chocolate;
+}
+#p1{
+    font-family: 'Arial';
+    font-size: normal;
+    line-height: normal ;
+    text-transform: uppercase;
+}
+#p2{
+    font-family: 'Verdana';
+    font-size: normal;
+    line-height:normal ;
+    text-transform: lowercase;
+    text-transform: capitalize;
+}
